@@ -1,0 +1,44 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+:root {
+  /* Colors */
+  --bgc-page: #ebebeb;
+  --bgc-fields: #f7f7f7;
+  --text-color_primary: #1a1814;
+  --text-color_secondary: #14141466;
+  --color_white: #ffffff;
+  --color_red: #cc312d;
+
+  /* Fields */
+  --border-radius: 4rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.4rem;
+}
+
+@media screen and (min-width: 768px) {
+  body {
+    font-size: 1.4rem;
+  }
+  h2 {
+    font-size: 2.2rem;
+  }
+  h3 {
+    font-size: 1.6rem;
+  }
+}
