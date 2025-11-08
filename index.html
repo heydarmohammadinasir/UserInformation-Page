@@ -5,7 +5,242 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/font.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <title>Final Task</title>
   </head>
-  <body></body>
+  <body data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+    <section class="container main-section">
+      <div class="form">
+        <h2 class="form__title">اطلاعات کاربری شما</h2>
+        <div class="delivery-info">
+          <h3 class="delivery__title">اطلاعات تحویل گیرنده</h3>
+          <div class="delivery-info__inputs">
+            <div class="form__field">
+              <label for="fullname">نام و نام خانوادگی</label>
+              <input
+                type="text"
+                class="fullname__input"
+                id="fullname"
+                value="حیدر محمدی"
+              />
+            </div>
+            <div class="form__field">
+              <label for="phonenumber">شماره تماس گیرنده</label>
+              <input
+                type="text"
+                id="phonenumber"
+                class="phonenumber__input"
+                value="09123456789"
+              />
+            </div>
+          </div>
+          <div class="address-title__container">
+            <h3 class="delivery__title">آدرس تحویل</h3>
+            <span class="delivery__address"
+              ><i class="fa-solid fa-plus"></i> انتخاب آدرس</span
+            >
+          </div>
+
+          <div class="delivery-info__inputs">
+            <div class="form__field">
+              <label for="province">استان</label>
+              <select id="province" class="province__input">
+                <option value="خوزستان">خوزستان</option>
+                <option value="تهران">تهران</option>
+                <option value="اصفهان">اصفهان</option>
+              </select>
+            </div>
+            <div class="form__field">
+              <label for="city">شهر</label>
+              <select id="city" class="city__input">
+                <option value="خرمشهر">خرمشهر</option>
+                <option value="آبادان">آبادان</option>
+                <option value="اهواز">اهواز</option>
+              </select>
+            </div>
+          </div>
+          <div class="delivery-info__inputs">
+            <div class="form__field">
+              <label for="fullname">پلاک</label>
+              <input
+                type="text"
+                class="fullname__input"
+                id="fullname"
+                value="9"
+              />
+            </div>
+            <div class="form__field">
+              <label for="phonenumber">کدپستی</label>
+              <input
+                type="text"
+                id="phonenumber"
+                class="phonenumber__input"
+                value="۳۲۱۲۵۶۳۷۴۹۰"
+              />
+            </div>
+          </div>
+          <div class="delivery-info__inputs">
+            <div class="form__field">
+              <label for="phonenumber">نشانی پستی</label>
+              <textarea name="comment" form="usrform">
+ خرمشهر - میدان معلم - بلوار ساحلی ...</textarea
+              >
+            </div>
+          </div>
+        </div>
+        <div class="send-way__container">
+          <h3 class="send-way__title">انتخاب نحوه ارسال</h3>
+          <span class="badge">3 محصول در سبد خرید</span>
+        </div>
+        <div class="select-type">
+          <div class="select-control">
+            <input type="radio" name="delivery-way" id="tipacs" />
+            <label class="label" for="tipacs">
+              <span class="select-text">تیپاکس با بیمه (1 تا 3 روز کاری)</span>
+              <span class="price-radio">45.000 تومان</span>
+            </label>
+          </div>
+          <div class="select-control">
+            <input type="radio" name="delivery-way" id="pishtaz" />
+            <label class="label" for="pishtaz">
+              <span class="select-text">پست پیشتاز (2 تا 5روز کاری)</span>
+              <span class="price-radio">80.000 تومان</span>
+            </label>
+          </div>
+        </div>
+      </div>
+      <aside class="sidebar">
+        <h2 class="sidebar__title">اطلاعات خرید</h2>
+        <div class="sidebar__container">
+          <div class="products__list">
+            <div class="product__items">
+              <div class="product-img__container">
+                <img src="assets/images/perfume1.png" alt="" />
+              </div>
+              <div class="product__details">
+                <div class="product__header">
+                  <h4>
+                    Hugo Just Different
+                    <p>هوگو بوس جاست دیفرنت</p>
+                  </h4>
+
+                  <strong>100 میل</strong>
+                </div>
+                <div class="product__footer">
+                  <h4>
+                    1.550.000
+                    <p>تومان</p>
+                  </h4>
+                  <div class="product__options">
+                    <div class="product__option">
+                      <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="product__option">1</div>
+                    <div class="product__option">
+                      <i class="fa-solid fa-trash" style="color: #ff0000"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="product__items">
+              <div class="product-img__container">
+                <img src="assets/images/perfume2.png" alt="" />
+              </div>
+              <div class="product__details">
+                <div class="product__header">
+                  <h4>
+                    Hugo Just Different
+                    <p>هوگو بوس جاست دیفرنت</p>
+                  </h4>
+
+                  <strong>100 میل</strong>
+                </div>
+                <div class="product__footer">
+                  <h4>
+                    1.550.000
+                    <p>تومان</p>
+                  </h4>
+                  <div class="product__options">
+                    <div class="product__option">
+                      <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="product__option">1</div>
+                    <div class="product__option">
+                      <i class="fa-solid fa-trash" style="color: #ff0000"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="product__items">
+              <div class="product-img__container">
+                <img src="assets/images/perfume3.png" alt="" />
+              </div>
+              <div class="product__details">
+                <div class="product__header">
+                  <h4>
+                    Hugo Just Different
+                    <p>هوگو بوس جاست دیفرنت</p>
+                  </h4>
+
+                  <strong>100 میل</strong>
+                </div>
+                <div class="product__footer">
+                  <h4>
+                    1.550.000
+                    <p>تومان</p>
+                  </h4>
+                  <div class="product__options">
+                    <div class="product__option">
+                      <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="product__option">1</div>
+                    <div class="product__option">
+                      <i class="fa-solid fa-trash" style="color: #ff0000"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="purchase__container">
+            <div class="purchase__details-container">
+              <div class="purchase__details">خرید شما:</div>
+              <div>1.450.000 تومان</div>
+            </div>
+            <div class="purchase__details-container">
+              <div class="purchase__total-amount">هزینه ارسال:</div>
+              <div>0 تومان</div>
+            </div>
+            <div class="purchase__details-container">
+              <div class="purchase__total-amount">مبلغ قابل پرداخت:</div>
+              <div>8.450.000 تومان</div>
+            </div>
+          </div>
+          <div class="payment-gateway__container">
+            <div class="payment-gateway">
+              <div class="payment__img">
+                <img src="assets/images/Payment Gateway.png" alt="" />
+              </div>
+              <span>پرداخت امن با کارت‌های عضو شتاب از طریق درگاه زیبال</span>
+            </div>
+          </div>
+          <button class="btn btn--primary">پرداخت و خرید محصول</button>
+        </div>
+      </aside>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
 </html>
