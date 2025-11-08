@@ -11,6 +11,11 @@
   src: url(../assets/fonts/Vazirmatn-Bold.woff2) format(woff2);
 }
 
-body {
+body,
+input,
+select,
+textarea,
+button {
   font-family: vazir;
+  font-size: 1.4rem;
 }
